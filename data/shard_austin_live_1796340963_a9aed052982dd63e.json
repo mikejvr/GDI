@@ -1,0 +1,739 @@
+{
+  "created_at_utc": "2026-12-03T23:36:03.873290+00:00",
+  "data": {
+    "captured_at": "2026-12-03T23:36:03Z",
+    "events": [
+      {
+        "category": "arts & theatre",
+        "end_time": null,
+        "event_id": "Z7r9jZ1A7-073",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Buena Vista Social Club (Touring)",
+        "notes": null,
+        "start_time": "2026-12-04T01:30:00Z",
+        "venue": {
+          "location": null,
+          "name": "Bass Concert Hall"
+        }
+      },
+      {
+        "category": "arts & theatre",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAe84_",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Steph Tolev",
+        "notes": null,
+        "start_time": "2026-12-04T01:30:00Z",
+        "venue": {
+          "location": null,
+          "name": "Cap City Comedy Club"
+        }
+      },
+      {
+        "category": "music",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAZgaV",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Los Tucanes de Tijuana",
+        "notes": null,
+        "start_time": "2026-12-04T02:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Austin City Limits Live at The Moody Theater"
+        }
+      },
+      {
+        "category": "music",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAekGK",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Danny Brown - Mohawk 20th Anniversary",
+        "notes": null,
+        "start_time": "2026-12-04T02:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "The Mohawk-Austin"
+        }
+      },
+      {
+        "category": "sports",
+        "end_time": null,
+        "event_id": "Z7r9jZ1A7-t-Y",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Extreme Dwarfanator Wrestling",
+        "notes": null,
+        "start_time": "2026-12-04T02:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Come and Take It Live"
+        }
+      },
+      {
+        "category": "undefined",
+        "end_time": null,
+        "event_id": "Z7r9jZ1A7PS1F",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Bo Johnson",
+        "notes": null,
+        "start_time": "2026-12-04T02:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Cap City Comedy Club"
+        }
+      },
+      {
+        "category": "music",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAZ3f-",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Eyes Set To Kill",
+        "notes": null,
+        "start_time": "2026-12-05T00:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Come and Take It Live"
+        }
+      },
+      {
+        "category": "music",
+        "end_time": null,
+        "event_id": "G5dIZ_kYgZCuz",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Disney Descendants, ZOMBIES & Camp Rock: Worlds Collide Concert Tour",
+        "notes": null,
+        "start_time": "2026-12-05T01:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Moody Center ATX"
+        }
+      },
+      {
+        "category": "arts & theatre",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAe84O",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Steph Tolev",
+        "notes": null,
+        "start_time": "2026-12-05T01:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Cap City Comedy Club"
+        }
+      },
+      {
+        "category": "undefined",
+        "end_time": null,
+        "event_id": "Z7r9jZ1A7PS1A",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Bo Johnson",
+        "notes": null,
+        "start_time": "2026-12-05T01:30:00Z",
+        "venue": {
+          "location": null,
+          "name": "Cap City Comedy Club"
+        }
+      },
+      {
+        "category": "music",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AA7KOZ",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Black Angels",
+        "notes": null,
+        "start_time": "2026-12-05T02:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "The Mohawk-Austin"
+        }
+      },
+      {
+        "category": "music",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAZUa0",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "John R. Miller",
+        "notes": null,
+        "start_time": "2026-12-05T02:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "3TEN ACL Live"
+        }
+      },
+      {
+        "category": "music",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAvxPS",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Kansas",
+        "notes": null,
+        "start_time": "2026-12-05T02:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Austin City Limits Live at The Moody Theater"
+        }
+      },
+      {
+        "category": "arts & theatre",
+        "end_time": null,
+        "event_id": "Z7r9jZ1A7-07K",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Buena Vista Social Club (Touring)",
+        "notes": null,
+        "start_time": "2026-12-05T02:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Bass Concert Hall"
+        }
+      },
+      {
+        "category": "music",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AA7kbN",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Cory Morrow",
+        "notes": null,
+        "start_time": "2026-12-05T02:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "04 Center"
+        }
+      },
+      {
+        "category": "arts & theatre",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAe84-",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Steph Tolev",
+        "notes": null,
+        "start_time": "2026-12-05T03:15:00Z",
+        "venue": {
+          "location": null,
+          "name": "Cap City Comedy Club"
+        }
+      },
+      {
+        "category": "undefined",
+        "end_time": null,
+        "event_id": "Z7r9jZ1A7PS1k",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Bo Johnson",
+        "notes": null,
+        "start_time": "2026-12-05T03:45:00Z",
+        "venue": {
+          "location": null,
+          "name": "Cap City Comedy Club"
+        }
+      },
+      {
+        "category": "miscellaneous",
+        "end_time": null,
+        "event_id": "LvZ18Q9v4PVAjL8Z0XN7z",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "BRICK CONVENTION | LEGO Fan Expo | Austin, TX",
+        "notes": null,
+        "start_time": "2026-12-05T16:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Palmer Events Center"
+        }
+      },
+      {
+        "category": "arts & theatre",
+        "end_time": null,
+        "event_id": "Z7r9jZ1A7-074",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Buena Vista Social Club (Touring)",
+        "notes": null,
+        "start_time": "2026-12-05T20:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Bass Concert Hall"
+        }
+      },
+      {
+        "category": "arts & theatre",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAe84g",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Pinky Patel",
+        "notes": null,
+        "start_time": "2026-12-05T22:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Cap City Comedy Club"
+        }
+      },
+      {
+        "category": "arts & theatre",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAe84x",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Steph Tolev",
+        "notes": null,
+        "start_time": "2026-12-06T01:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Cap City Comedy Club"
+        }
+      },
+      {
+        "category": "arts & theatre",
+        "end_time": null,
+        "event_id": "Z7r9jZ1A7-y0e",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Ben Schwartz",
+        "notes": null,
+        "start_time": "2026-12-06T02:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Austin City Limits Live at The Moody Theater"
+        }
+      },
+      {
+        "category": "undefined",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AA7Krf",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "The Impossibles - Mohawk 20th Anniversary",
+        "notes": null,
+        "start_time": "2026-12-06T02:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "The Mohawk-Austin"
+        }
+      },
+      {
+        "category": "music",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAZ8GA",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "American Aquarium",
+        "notes": null,
+        "start_time": "2026-12-06T02:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "3TEN ACL Live"
+        }
+      },
+      {
+        "category": "arts & theatre",
+        "end_time": null,
+        "event_id": "Z7r9jZ1A7-07f",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Buena Vista Social Club (Touring)",
+        "notes": null,
+        "start_time": "2026-12-06T02:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Bass Concert Hall"
+        }
+      },
+      {
+        "category": "arts & theatre",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAe84N",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Steph Tolev",
+        "notes": null,
+        "start_time": "2026-12-06T03:30:00Z",
+        "venue": {
+          "location": null,
+          "name": "Cap City Comedy Club"
+        }
+      },
+      {
+        "category": "undefined",
+        "end_time": null,
+        "event_id": "Z7r9jZ1A7PS16",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Bo Johnson",
+        "notes": null,
+        "start_time": "2026-12-06T03:45:00Z",
+        "venue": {
+          "location": null,
+          "name": "Cap City Comedy Club"
+        }
+      },
+      {
+        "category": "arts & theatre",
+        "end_time": null,
+        "event_id": "Z7r9jZ1A7-07p",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Buena Vista Social Club (Touring)",
+        "notes": null,
+        "start_time": "2026-12-06T19:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Bass Concert Hall"
+        }
+      },
+      {
+        "category": "arts & theatre",
+        "end_time": null,
+        "event_id": "Z7r9jZ1A7-079",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Buena Vista Social Club (Touring)",
+        "notes": null,
+        "start_time": "2026-12-07T00:30:00Z",
+        "venue": {
+          "location": null,
+          "name": "Bass Concert Hall"
+        }
+      },
+      {
+        "category": "undefined",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAZ44x",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Dale Elliott Jr",
+        "notes": null,
+        "start_time": "2026-12-07T01:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Cap City Comedy Club"
+        }
+      },
+      {
+        "category": "music",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAe9a0",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Echos w/ Summer Hoop",
+        "notes": null,
+        "start_time": "2026-12-07T01:30:00Z",
+        "venue": {
+          "location": null,
+          "name": "3TEN ACL Live"
+        }
+      },
+      {
+        "category": "undefined",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAe8pZ",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Jamie Wolf",
+        "notes": null,
+        "start_time": "2026-12-07T01:30:00Z",
+        "venue": {
+          "location": null,
+          "name": "Cap City Comedy Club"
+        }
+      },
+      {
+        "category": "music",
+        "end_time": null,
+        "event_id": "rZ7HnEZ1Afk3qV",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Babe Haven, Spaced, Scarlet Demore",
+        "notes": null,
+        "start_time": "2026-12-07T02:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Come and Take It Live"
+        }
+      },
+      {
+        "category": "music",
+        "end_time": null,
+        "event_id": "G5dIZ_pSwIiYM",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Blue Monday w/ Soul Man Sam & Lindsay Beaver ",
+        "notes": null,
+        "start_time": "2026-12-08T01:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Antone's Nightclub"
+        }
+      },
+      {
+        "category": "arts & theatre",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAZFGx",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "A Magical Cirque Christmas (Touring)",
+        "notes": null,
+        "start_time": "2026-12-08T01:30:00Z",
+        "venue": {
+          "location": null,
+          "name": "Austin City Limits Live at The Moody Theater"
+        }
+      },
+      {
+        "category": "sports",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAZUAt",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Texas Longhorns Mens Basketball vs. Jackson State Tigers Mens Basketball",
+        "notes": null,
+        "start_time": "2026-12-08T00:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Moody Center ATX"
+        }
+      },
+      {
+        "category": "music",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAv60J",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Insomnium w/ Amorphis",
+        "notes": null,
+        "start_time": "2026-12-09T00:30:00Z",
+        "venue": {
+          "location": null,
+          "name": "Come and Take It Live"
+        }
+      },
+      {
+        "category": "undefined",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAe8pv",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Janine Harouni",
+        "notes": null,
+        "start_time": "2026-12-09T01:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Cap City Comedy Club"
+        }
+      },
+      {
+        "category": "film",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAe7ud",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "A Live Conversation with Chevy Chase following a screening of National Lampoon???s Christmas Vacation",
+        "notes": null,
+        "start_time": "2026-12-09T01:30:00Z",
+        "venue": {
+          "location": null,
+          "name": "Austin City Limits Live at The Moody Theater"
+        }
+      },
+      {
+        "category": "music",
+        "end_time": null,
+        "event_id": "G5dIZ_55_THx_",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Beartooth: Pure Ecstasy World Tour",
+        "notes": null,
+        "start_time": "2026-12-10T00:30:00Z",
+        "venue": {
+          "location": null,
+          "name": "Austin City Limits Live at The Moody Theater"
+        }
+      },
+      {
+        "category": "music",
+        "end_time": null,
+        "event_id": "Z7r9jZ1A70I8v",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Beartooth: Pure Ecstasy World Tour",
+        "notes": null,
+        "start_time": "2026-12-10T00:30:00Z",
+        "venue": {
+          "location": null,
+          "name": "Austin City Limits Live at The Moody Theater"
+        }
+      },
+      {
+        "category": "music",
+        "end_time": null,
+        "event_id": "G5dIZ_od7G9C0",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+        "notes": null,
+        "start_time": "2026-12-10T01:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Moody Center ATX"
+        }
+      },
+      {
+        "category": "undefined",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAe7a-",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "ATXplained Live",
+        "notes": null,
+        "start_time": "2026-12-10T01:30:00Z",
+        "venue": {
+          "location": null,
+          "name": "Bass Concert Hall"
+        }
+      },
+      {
+        "category": "undefined",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAZ4bO",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Nasser Al-Rayess",
+        "notes": null,
+        "start_time": "2026-12-10T01:30:00Z",
+        "venue": {
+          "location": null,
+          "name": "Cap City Comedy Club"
+        }
+      },
+      {
+        "category": "music",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAvg1Z",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Hayes Carll w/ Calder Allen",
+        "notes": null,
+        "start_time": "2026-12-10T02:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "04 Center"
+        }
+      },
+      {
+        "category": "sports",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAeArd",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Texas Longhorns Womens Basketball vs. Arkansas State Red Wolves Womens Basketball",
+        "notes": null,
+        "start_time": "2026-12-10T00:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Moody Center ATX"
+        }
+      },
+      {
+        "category": "undefined",
+        "end_time": null,
+        "event_id": "Z7r9jZ1A7J8bt",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Christian Johnson",
+        "notes": null,
+        "start_time": "2026-12-11T00:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Cap City Comedy Club"
+        }
+      },
+      {
+        "category": "arts & theatre",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAe8pf",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Dustin Nickerson",
+        "notes": null,
+        "start_time": "2026-12-11T01:15:00Z",
+        "venue": {
+          "location": null,
+          "name": "Cap City Comedy Club"
+        }
+      },
+      {
+        "category": "music",
+        "end_time": null,
+        "event_id": "G5dIZ_89Fdlnk",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Venna w/ Khal!l",
+        "notes": null,
+        "start_time": "2026-12-11T02:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Antone's Nightclub"
+        }
+      },
+      {
+        "category": "music",
+        "end_time": null,
+        "event_id": "Z7r9jZ1AAe7C4",
+        "expected_attendance": 0,
+        "is_sold_out": false,
+        "name": "Live from Laurel Canyon - Stories of American Folk Rock",
+        "notes": null,
+        "start_time": "2026-12-11T02:00:00Z",
+        "venue": {
+          "location": null,
+          "name": "Austin City Limits Live at The Moody Theater"
+        }
+      }
+    ],
+    "kind": "business_dna.gig_demand_signal",
+    "market": "austin_tx",
+    "platform": "ticketmaster_nws",
+    "source_meta": {
+      "events_api": "ticketmaster",
+      "fetched_at": 1796340963.8728704,
+      "source": "live_fetcher",
+      "weather_api": "nws"
+    },
+    "surge_cells": [],
+    "weather": {
+      "alerts": [],
+      "condition_code": "chance rain showers",
+      "feels_like_c": 27.8,
+      "precip_intensity_mm_hr": 0,
+      "precip_probability": 26,
+      "temp_c": 27.8,
+      "timestamp": "2026-12-03T23:36:03Z",
+      "visibility_km": null,
+      "wind_gust_kph": null,
+      "wind_speed_kph": 0
+    }
+  },
+  "lineage": {
+    "asset_id": "austin_live_1796340963",
+    "extractor_id": "nexus.gig_demand_signals.v1",
+    "notes": "Gig demand signals from scheduled poller/scraper.",
+    "source_id": "live_fetcher"
+  },
+  "producer": "nexus.gig_demand_signals.v1",
+  "shard_id": "shard_austin_live_1796340963_a9aed052982dd63e",
+  "shard_type": "gig_demand_signal"
+}
